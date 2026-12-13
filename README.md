@@ -1,3 +1,5 @@
+![Bannière de Scriptly](docs/banniere.png)
+
 ## Scripts et fonctionnalités
 
 - Gestion utilisateurs (Système): `public/scripts/systeme/batch/user-management.bat`
